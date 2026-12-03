@@ -63,3 +63,9 @@ const images = [
     description: "Lighthouse Coast Sea",
   },
 ];
+
+const gallery = document.querySelector(".gallery");
+
+images.forEach((image) => {
+  const { preview, original, description } = image;
+});
