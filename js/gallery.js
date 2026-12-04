@@ -68,4 +68,16 @@ const gallery = document.querySelector(".gallery");
 
 images.forEach((image) => {
   const { preview, original, description } = image;
+  const markup = `
+    <li class="gallery-item">
+      <a class="gallery-link" href="${original}">
+        <img
+          class="gallery-image"
+          src="${preview}"
+          data-source="${original}"
+          alt="${description}"
+        />
+      </a>
+    </li>
+  `;
 });
