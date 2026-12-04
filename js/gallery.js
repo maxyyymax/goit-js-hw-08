@@ -80,4 +80,5 @@ images.forEach((image) => {
       </a>
     </li>
   `;
+  gallery.insertAdjacentHTML("beforeend", markup);
 });
