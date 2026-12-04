@@ -82,3 +82,13 @@ images.forEach((image) => {
   `;
   gallery.insertAdjacentHTML("beforeend", markup);
 });
+
+gallery.addEventListener("click", (event) => {
+  console.log(event.target);
+});
+
+if (event.target.tagName === "IMG") {
+  console.log("This is image");
+  const largeImage = event.target.getAttribute("data-source");
+  console.log(largeImage);
+}
