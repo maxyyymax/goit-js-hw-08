@@ -66,8 +66,11 @@ const images = [
 
 const gallery = document.querySelector(".gallery");
 
+let galleryMarkup = "";
+
 images.forEach((image) => {
   const { preview, original, description } = image;
+
   const markup = `
     <li class="gallery-item">
       <a class="gallery-link" href="${original}">
@@ -80,8 +83,11 @@ images.forEach((image) => {
       </a>
     </li>
   `;
-  gallery.insertAdjacentHTML("beforeend", markup);
+
+  galleryMarkup += markup;
 });
+
+gallery.insertAdjacentHTML("beforeend", galleryMarkup);
 
 gallery.addEventListener("click", (event) => {
   console.log(event.target);
