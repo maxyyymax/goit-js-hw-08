@@ -90,5 +90,9 @@ gallery.addEventListener("click", (event) => {
     const largeImage = event.target.getAttribute("data-source");
     console.log(largeImage);
     event.preventDefault();
+    const markup = `<img 
+  src="${largeImage}"/>`;
+    const instance = basicLightbox.create(markup);
+    instance.show();
   }
 });
